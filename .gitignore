@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Zertifikate / Schlüssel – NIEMALS hochladen!
+*.pfx
+*.snk
+*.p12
+
+# Veröffentlichungen und Setups (gehören in GitHub-Releases, nicht ins Repository)
+publish/
+Setup/
+*.exe
+*.zip
